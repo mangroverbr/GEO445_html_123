@@ -1,0 +1,162 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Mapping</title>
+</head>
+
+<body bgcolor="lightyellow">
+    <!-- annoucement -->
+    <marquee behavior="scroll" direction="left">
+        ระบบ Web Mapping Portal (เวอร์ชันทดลอง)
+    </marquee>
+    <br>
+    <!-- log in (top right) -->
+    <div align="right" >
+        <form>
+            Username:
+            <input type="text" size="10" placeholder="user" required>
+            Password:
+            <input type="password" size="10" placeholder="******" required>
+            <input type="submit" value="Login">
+        </form>
+    </div>
+
+<div class="header" >
+    <h1><font size = "15" color="darkgreen">Web Mapping</font></h1>
+    <p><font color="blue">ระบบแผนที่ออนไลน์เพื่อแสดงข้อมูลเชิงพื้นที่</font></p>
+    <p><small>Last update: 2026 | Coordinate reference: WGS84 (EPSG:4326)</small></p>
+</div>
+
+
+    <!-- Navigation -->
+    <p align="center">
+        <a href="test.html" accesskey="h">Home MAP|</a>
+        <a href="layers.html" accesskey="l">Layers|</a>
+        <a href="about.html" accesskey="m">Metadata|</a>
+    </p>
+    <hr>
+    <table border="1" width="100%" bgcolor="#ffffff">
+        <tr>
+            <td width="70%" height="500" align="center">
+                <h2>Map Frame</h2>
+                <p>(พื้นที่สำหรับแผนที่)</p>
+                <p>
+                    <b>Map Tools</b>
+                    <button type="button">Zoom in</button>
+                    <button type="button">Zoom out</button>
+                    <button type="button">Reset Map</button>
+                </p>
+<p>Map Loading Status:</p>
+<progress value="60" max="100"></progress>
+
+
+
+            </td>
+
+            <!-- Layer -->
+
+            <td width="30%" valign="top">
+                <h3>Legend</h3>
+                <!-- legend -->
+                <ul>
+                    <li>
+                        <font color="red">■</font>Road
+                    </li>
+                    <li>
+                        <font color="blue">■</font>River
+                    </li>
+                    <li>
+                        <font color="green">■</font>Landuse
+                    </li>
+                    <li>
+                        <font color="purple">■</font>POI
+                    </li>
+</ul>
+                    <!-- Leyer select Form -->
+                    <form action="">
+                        <fieldset>
+
+                            <legend><b> เลือกชั้นข้อมูล</b></legend>
+
+                            <input type="checkbox" id="lyr_road" required>
+                            <label for="lyr_road">Road</label><br>
+
+                            <input type="checkbox" id="lyr_river" >
+                            <label for="lyr_river">River</label><br>
+
+                            <input type="checkbox" id="lyr_landuse" >
+                            <label for="lyr_landuse">landuse</label><br>
+
+                            <input type="checkbox" id="lyr_poi" >
+                            <label for="lyr_poi">poi</label> <br>
+
+                            <br>
+                            <input type="submit" value="Apply Layer">
+                            <input type="reset" value="Clear">
+
+                        </fieldset>
+                    </form>
+                
+            </td>
+        </tr>
+    </table>
+
+    <h3>Map Info</h3>
+    <ul>
+        <li>Coordinate System: WGS84 (EPSG:4326)</li>
+        <li>Data format: GeoJSON / Raster</li>
+        <li>Update date: 2026</li>
+    </ul>
+    <hr>
+
+    <!-- feedback form -->
+    <h3>feedback form</h3>
+    <form action="">
+        <fieldset>
+            <legend>ข้อเสนอแนะ</legend>
+            ชื่อผู้ใช้ <br>
+            <input type="text" placeholder="Name" required maxlength="50"><br><br>
+
+            อีเมล<br>
+            <input type="email" placeholder="name@gmail.com" required><br><br>
+
+            สถานะผู้ใช้ <br>
+            <input type="radio" name="role" id="r1" checked>
+            <label for="r1">Student</label>
+
+            <input type="radio" name="role" id="r2">
+            <label for="r2">Staff</label>
+
+            <input type="radio" name="role" id="r3">
+            <label for="r3">Guest</label>
+            <br><br>
+
+            ประเด็นที่พบ: <br>
+            <select name="" id="">
+                <option value="">เลือกหัวข้อ</option>
+                <option value="">แผนที่ไม่ขึ้น</option>
+                <option value="">ข้อมูลไม่อัพเดทอ</option>
+                <option value="">อื่นๆ </option>
+            </select>
+            <br><br>
+            ข้อความเพิ่มเติม: <br>
+            <textarea rows="4" cols="40" placeholder="พิมพ์ข้อเสนอแนะ"></textarea>
+            <br><br>
+
+            <input type="submit" value="Send">
+            <input type="reset" value="Reset">
+        </fieldset>
+    </form>
+    <hr>
+
+<div class="footer">
+    Created by: <b>Student Name</b> |
+    Course: GEO445 |
+    Contact: student@gmail.com
+</div>
+
+</body>
+
+</html>

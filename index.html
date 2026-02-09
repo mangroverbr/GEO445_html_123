@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>My Web Mapping</title>
+</head>
+
+<body>
+
+<!-- LOGIN SECTION (Top Right) -->
+<div align="right">
+  <form>
+    Username:
+    <input type="text" size="10">
+    Password:
+    <input type="password" size="10">
+    <input type="submit" value="Login">
+  </form>
+</div>
+
+<h1>Web Mapping Portal</h1>
+<p>ระบบแผนที่ออนไลน์เพื่อแสดงข้อมูลเชิงพื้นที่</p>
+<hr>
+
+<p>
+  <a href="index.html">Home Map</a> |
+  <a href="layers.html">Layers</a> |
+  <a href="about.html">Metadata</a>
+</p>
+<hr>
+
+<table border="1" width="100%">
+  <tr>
+
+    <!-- MAP FRAME -->
+    <td width="70%" height="500" align="center">
+      <h2>MAP FRAME</h2>
+      <p>(พื้นที่สำหรับแผนที่)</p>
+    </td>
+
+    <!-- LAYER PANEL -->
+    <td width="30%" valign="top">
+      <h2>Legend / Layers</h2>
+
+      <form>
+        <input type="checkbox"> Road<br>
+        <input type="checkbox"> River<br>
+        <input type="checkbox"> Landuse<br>
+        <input type="checkbox"> POI<br>
+        <br>
+        <input type="submit" value="Apply Layer">
+      </form>
+
+    </td>
+
+  </tr>
+</table>
+
+<h3>Map Info</h3>
+<ul>
+  <li>Coordinate System: WGS84 (EPSG:4326)</li>
+  <li>Data format: GeoJSON / Raster</li>
+  <li>Update date: 2026</li>
+</ul>
+
+<hr>
+
+<p>
+  Created by: <b>Student Name</b> |
+  Course: GEO445 |
+  Contact: student@gmail.com
+</p>
+
+</body>
+</html>

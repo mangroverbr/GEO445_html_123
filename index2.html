@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width">
+  <title>My Web Mapping</title>
+</head>
+
+<body>
+
+<!-- Announcement (HTML classic) -->
+<marquee behavior="scroll" direction="left">
+  ประกาศ: ระบบ Web Mapping Portal (เวอร์ชันทดลอง) • อัปเดตปี 2026 • โปรดตรวจสอบข้อมูลก่อนใช้งานจริง
+</marquee>
+
+<!-- LOGIN SECTION (Top Right) -->
+<div align="right">
+  <form>
+    Username:
+    <input type="text" size="10" placeholder="user" required>
+    Password:
+    <input type="password" size="10" placeholder="****" required>
+    <input type="submit" value="Login">
+  </form>
+</div>
+
+<h1>Web Mapping Portal</h1>
+<p>ระบบแผนที่ออนไลน์เพื่อแสดงข้อมูลเชิงพื้นที่</p>
+<p><small>Last update: 2026 | Coordinate reference: WGS84 (EPSG:4326)</small></p>
+<hr>
+
+<!-- Navigation -->
+<p>
+  <a href="index.html" accesskey="h">Home Map</a> |
+  <a href="layers.html" accesskey="l">Layers</a> |
+  <a href="about.html" accesskey="m">Metadata</a>
+</p>
+<hr>
+
+<table border="1" width="100%">
+  <tr>
+
+    <!-- MAP FRAME -->
+    <td width="70%" height="500" align="center">
+      <h2>MAP FRAME</h2>
+      <p>(พื้นที่สำหรับแผนที่)</p>
+
+      <!-- Simple "Map Tools" (HTML only UI concept) -->
+      <p>
+        <b>Map Tools:</b>
+        <button type="button">Zoom In</button>
+        <button type="button">Zoom Out</button>
+        <button type="button">Reset Map</button>
+      </p>
+
+      <p><small>*ปุ่มจะเชื่อมด้วย JavaScript)</small></p>
+    </td>
+
+    <!-- LAYER PANEL -->
+    <td width="30%" valign="top">
+      <h2>Legend / Layers</h2>
+
+      <!-- Legend with simple symbols (HTML classic) -->
+      <p><b>Legend</b></p>
+      <ul>
+        <li><font color="red">■</font> Road</li>
+        <li><font color="blue">■</font> River</li>
+        <li><font color="green">■</font> Landuse</li>
+        <li><font color="purple">■</font> POI</li>
+      </ul>
+
+      <hr>
+
+      <!-- Layer Selection Form -->
+      <form>
+        <fieldset>
+          <legend><b>เลือกชั้นข้อมูล</b></legend>
+
+          <input type="checkbox" id="lyr_road">
+          <label for="lyr_road">Road</label><br>
+
+          <input type="checkbox" id="lyr_river">
+          <label for="lyr_river">River</label><br>
+
+          <input type="checkbox" id="lyr_landuse">
+          <label for="lyr_landuse">Landuse</label><br>
+
+          <input type="checkbox" id="lyr_poi">
+          <label for="lyr_poi">POI</label><br>
+
+          <br>
+          <input type="submit" value="Apply Layer">
+          <input type="reset" value="Clear">
+        </fieldset>
+      </form>
+
+    </td>
+
+  </tr>
+</table>
+
+<h3>Map Info</h3>
+<ul>
+  <li>Coordinate System: WGS84 (EPSG:4326)</li>
+  <li>Data format: GeoJSON / Raster</li>
+  <li>Update date: 2026</li>
+</ul>
+
+<hr>
+
+<!-- Feedback Form -->
+<h3>Feedback Form</h3>
+<form>
+  <fieldset>
+    <legend><b>ส่งข้อเสนอแนะ</b></legend>
+
+    ชื่อผู้ใช้: <br>
+    <input type="text" placeholder="Student Name" required maxlength="50"><br><br>
+
+    อีเมล: <br>
+    <input type="email" placeholder="student@gmail.com" required><br><br>
+
+    สถานะผู้ใช้: <br>
+    <input type="radio" name="role" id="r1" checked>
+    <label for="r1">Student</label>
+    <input type="radio" name="role" id="r2">
+    <label for="r2">Staff</label>
+    <input type="radio" name="role" id="r3">
+    <label for="r3">Guest</label>
+    <br><br>
+
+    ประเด็นที่พบ: <br>
+    <select>
+      <option>เลือกหัวข้อ</option>
+      <option>แผนที่แสดงผลผิด</option>
+      <option>ข้อมูลไม่อัปเดต</option>
+      <option>Legend ไม่ชัดเจน</option>
+      <option>อื่น ๆ</option>
+    </select>
+    <br><br>
+
+    ข้อความเพิ่มเติม: <br>
+    <textarea rows="4" cols="40" placeholder="พิมพ์ข้อเสนอแนะ..."></textarea>
+    <br><br>
+
+    <input type="submit" value="Send">
+    <input type="reset" value="Reset">
+  </fieldset>
+</form>
+
+<hr>
+
+<p>
+  Created by: <b>Student Name</b> |
+  Course: GEO445 |
+  Contact: student@gmail.com
+</p>
+
+</body>
+</html>
